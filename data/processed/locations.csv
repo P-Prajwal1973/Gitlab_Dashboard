@@ -1,0 +1,17 @@
+entity_name,city,country,region,type
+GitLab Inc,San Francisco,United States,North America,Mailing Address
+"GitLab Federal, LLC",Tysons,United States,North America,Mailing Address
+GitLab BV / GitLab IT BV,Amsterdam,Netherlands,EMEA,Office
+GitLab UK Ltd,London,United Kingdom,EMEA,Office
+GitLab France SAS,Paris,France,EMEA,Office
+GitLab GmbH,München,Germany,EMEA,Office
+GitLab PTY Ltd,North Sydney,Australia,APAC,Office
+GitLab Canada Corp.,Vancouver,Canada,North America,Office
+GitLab GK,Tokyo,Japan,APAC,Office
+GitLab Korea Limited,Seoul,South Korea,APAC,Office
+GitLab Singapore Holding PTE. LTD.,Singapore,Singapore,APAC,Office
+GitLab Singapore PTE LTD.,Singapore,Singapore,APAC,Office
+GitLab Ireland Limited,Dublin,Ireland,EMEA,Office
+GitLab Iberia SL,Madrid,Spain,EMEA,Office
+GitLab Israel Ltd,Tel Aviv,Israel,EMEA,Office
+GitLab India Private Ltd,Mumbai,India,APAC,Office

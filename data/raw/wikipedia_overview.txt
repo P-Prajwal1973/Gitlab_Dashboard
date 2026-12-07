@@ -1,0 +1,1669 @@
+SOURCE_URL: https://en.wikipedia.org/wiki/GitLab_Inc.
+
+--- VISIBLE TEXT ---
+GitLab Inc. - Wikipedia
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigation
+Main page
+Contents
+Current events
+Random article
+About Wikipedia
+Contact us
+Contribute
+Help
+Learn to edit
+Community portal
+Recent changes
+Upload file
+Special pages
+Search
+Search
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+(Top)
+1
+Overview
+2
+History
+Toggle History subsection
+2.1
+Fundraising
+2.2
+IPO
+3
+Adoption
+4
+Acquisitions
+5
+Controversy
+6
+See also
+7
+References
+8
+External links
+Toggle the table of contents
+GitLab Inc.
+1 language
+Português
+Edit links
+Article
+Talk
+English
+Read
+Edit
+View history
+Save
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+Save
+General
+What links here
+Related changes
+Upload file
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Switch to legacy parser
+Print/export
+Download as PDF
+Printable version
+In other projects
+Wikidata item
+Appearance
+move to sidebar
+hide
+From Wikipedia, the free encyclopedia
+Global software company
+Not to be confused with
+Git
+or
+GitHub
+.
+GitLab Inc.
+Show dark mode logo
+Show light mode logo
+Traded as
+Nasdaq
+:
+GTLB
+(Class A)
+Russell 1000
+component
+Industry
+Software
+Founded
+2014
+;
+12
+years ago
+(
+2014
+)
+[
+1
+]
+Founder
+Dmytro Zaporozhets
+Sytse Sijbrandij
+Headquarters
+San Francisco
+Area served
+Worldwide
+Key
+people
+Sytse "Sid" Sijbrandij (co-founder,
+Chairman
+)
+Bill Staples (
+CEO
+)
+[
+2
+]
+Jessica Ross (
+CFO
+)
+[
+3
+]
+Manav Khurana (CPMO)
+[
+4
+]
+Revenue
+US$
+759.2
+million
+(2025)
+[
+5
+]
+Operating income
+US$−143
+million
+(2025)
+[
+5
+]
+Net income
+US$−6.33
+million
+(2025)
+[
+5
+]
+Total assets
+US$1.399
+billion
+(2025)
+[
+5
+]
+Total equity
+US$821.3
+million
+(2025)
+[
+5
+]
+Number of employees
+2,375 (2025)
+[
+5
+]
+Website
+about
+.gitlab
+.com
+/company
+/
+Footnotes
+[
+6
+]
+[
+7
+]
+GitLab Inc.
+is an American company that operates and develops
+GitLab
+, an
+open-core
+DevOps
+software package that can develop, secure, and operate software.
+[
+8
+]
+GitLab includes a
+distributed version control
+system based on
+Git
+,
+[
+9
+]
+including features such as
+access control
+,
+[
+10
+]
+bug tracking
+,
+[
+11
+]
+software feature
+requests,
+task management
+,
+[
+12
+]
+and
+wikis
+[
+13
+]
+for every project, as well as
+snippets
+.
+[
+14
+]
+The
+open-source software
+project was created by
+Ukrainian
+developer Dmytro Zaporozhets and
+Dutch
+developer Sytse Sijbrandij.
+[
+15
+]
+In 2018, GitLab Inc. was considered to be the first partly Ukrainian
+unicorn
+.
+[
+16
+]
+[
+17
+]
+GitLab has an estimated over 30 million registered users, including 1 million active licensed users.
+[
+8
+]
+[
+18
+]
+There are more than 3,300 code contributors and team members in 60+ countries.
+[
+19
+]
+Overview
+[
+edit
+]
+GitLab B.V. was established in 2014 in
+Utrecht
+to continue the development of the open-source code-sharing platform launched in 2011 by Dmytro (or Dmitriy) Zaporozhets in
+Ukraine
+.
+[
+20
+]
+The company's co-founder Sytse Sijbrandij initially contributed to the project and decided to build a business around it.
+[
+21
+]
+[
+22
+]
+GitLab
+offers its platform
+using a
+freemium
+model.
+[
+21
+]
+Since its founding, GitLab Inc. has promoted
+remote work
+[
+23
+]
+and is known as one of the largest all-remote companies in the world.
+[
+24
+]
+By 2020, the company employed 1300 people in 65 countries.
+[
+23
+]
+[
+25
+]
+History
+[
+edit
+]
+This section
+may contain
+unverified
+or
+indiscriminate
+information
+in
+embedded lists
+.
+Please help
+clean up the lists
+by removing items or incorporating them into the text of the article.
+(
+December 2021
+)
+In June 2015, the company was changed to a United States corporation.
+[
+20
+]
+The company participated in the
+YCombinator
+seed accelerator
+Winter 2015 program. By 2015, notable customers included
+Alibaba Group
+and
+IBM
+.
+[
+22
+]
+In January 2017, a database administrator accidentally deleted the production database in the aftermath of a
+cyberattack
+, causing the loss of a substantial amount of issue data and merge request data.
+[
+26
+]
+The recovery process was
+live-streamed
+on
+YouTube
+.
+[
+27
+]
+[
+28
+]
+In April 2018, GitLab Inc. announced integration with
+Google Kubernetes Engine
+(GKE) to simplify the process of spinning up a new cluster to deploy applications.
+[
+29
+]
+In May 2018,
+GNOME
+moved to GitLab with over 400 projects and 900 contributors.
+[
+30
+]
+[
+31
+]
+In June 2020,
+KDE
+moved to GitLab with over 2,600 projects and 2,700 contributors.
+[
+32
+]
+[
+33
+]
+[
+34
+]
+On August 1, 2018, GitLab Inc. started development of Meltano.
+[
+35
+]
+On August 11, 2018, GitLab Inc. moved from
+Microsoft Azure
+to
+Google Cloud Platform
+, making the service inaccessible to users in several regions including:
+Crimea
+,
+Cuba
+,
+Iran
+,
+North Korea
+,
+Sudan
+, and
+Syria
+, due to sanctions imposed by
+Office of Foreign Assets Control
+of the
+United States
+.
+[
+36
+]
+In order to overcome this limitation, the non-profit organization
+Framasoft
+began providing a Debian mirror to make
+GitLab CE
+available in those countries.
+[
+37
+]
+In 2020 at the beginning of the
+COVID-19 pandemic
+, GitLab Inc. released "GitLab's Guide to All-Remote" as well as a course on remote management for the purpose of aiding companies interested in building all-remote work cultures.
+[
+38
+]
+[
+39
+]
+In April, the company expanded into the Australian and Japanese markets.
+[
+40
+]
+[
+41
+]
+By November, it was valued at more than $6 billion in a secondary market evaluation.
+[
+42
+]
+In 2021, OMERS participated in a secondary shares investment in GitLab Inc.
+[
+43
+]
+On March 18, 2021, GitLab Inc. licensed its technology to the Chinese company JiHu.
+[
+44
+]
+On June 30, 2021, GitLab Inc.
+spun out
+Meltano, an open source
+ELT
+platform.
+[
+45
+]
+On July 23, 2021, GitLab Inc. released its software Package Hunter, a Falco-based tool that detects malicious code,
+[
+46
+]
+under the open-source MIT Licence.
+On August 4, 2022, GitLab announced its plans for changing its
+Data Retention
+Policy and for automatically deleting inactive repositories which have not been modified for a year. As a result, in the following days GitLab received much criticism from the open-source community.
+[
+47
+]
+Shortly after, it was announced that dormant projects would not be deleted, and would instead remain accessible in an archived state, potentially using a slower type of storage.
+[
+48
+]
+[
+49
+]
+In May 2023, the company launched the "GitLab 16.0" platform as an AI-driven DevSecOps solution. It contained over 55 new features and enhancements.
+[
+50
+]
+In July 2024, Reuters reported that GitLab was exploring a potential sale after attracting acquisition interest, with cloud monitoring firm
+Datadog
+named as one of the interested parties.
+[
+51
+]
+In 2026, GitLab Inc. had over 10 thousand paying customers paying at least 5000 $/year, an increase of 8
+% year-on-year.
+[
+52
+]
+Fundraising
+[
+edit
+]
+GitLab Inc. initially raised $1.5 million in
+seed funding
+.
+[
+22
+]
+Subsequent funding rounds include:
+September 2015 - $4 million in
+Series A
+funding from
+Khosla Ventures
+.
+[
+53
+]
+September 2016 - $20 million in Series B funding from
+August Capital
+and others.
+[
+54
+]
+October 2016 - $20 million in Series C funding from
+GV
+and others.
+[
+55
+]
+September 19, 2018 - $100 million in Series D-round funding led by ICONIQ Capital.
+2019 - $268 million in Series E-round funding led by
+Goldman Sachs
+and
+ICONIQ Capital
+at a valuation of $2.7 billion.
+[
+56
+]
+[
+57
+]
+IPO
+[
+edit
+]
+On September 17, 2021, GitLab Inc. publicly filed a
+Form S-1
+registration statement for the
+initial public offering
+of its Class A common stock.
+[
+58
+]
+The stock began trading on
+NASDAQ
+under the ticker "GTLB" on October 14, 2021.
+[
+59
+]
+The IPO raised $650 million for the company.
+[
+59
+]
+Adoption
+[
+edit
+]
+GitLab Forge was officially adopted in 2023 by the French Ministry for Education to create a "Digital Educational Commons" of educational resources.
+[
+60
+]
+Acquisitions
+[
+edit
+]
+In March 2015, GitLab Inc. acquired the competing
+Git
+hosting service
+Gitorious
+, which had around 822,000 registered users at the time.
+[
+61
+]
+The users of Gitorious were encouraged to migrate to GitLab, and the service was discontinued in June 2015.
+[
+61
+]
+On March 15, 2017, GitLab Inc. announced the acquisition of
+Gitter
+.
+[
+62
+]
+Included in the announcement was the stated intent that Gitter would continue as a standalone project. Additionally, GitLab Inc. announced that the code would become
+open-source
+under an
+MIT License
+no later than June 2017.
+[
+63
+]
+In January 2018, GitLab Inc. acquired Gemnasium, a service that provided security scanners with alerts for known security vulnerabilities in open-source libraries of various languages.
+[
+64
+]
+The service was scheduled for complete shut-down on May 15. Gemnasium features and technology was integrated into GitLab EE and as part of
+CI/CD
+.
+[
+65
+]
+On June 11, 2020, GitLab Inc. acquired Peach Tech, a security software firm specializing in protocol
+fuzz testing
+, and Fuzzit,
+[
+66
+]
+a continuous "fuzz" security testing solution.
+On June 2, 2021, GitLab Inc. acquired UnReview, a tool that automates software review cycles.
+[
+67
+]
+On December 14, 2021, GitLab Inc. announced that it had acquired Opstrace, Inc., developers of an open-source
+software monitoring and observability
+platform.
+[
+68
+]
+In March 2024, GitLab Inc. acquired Oxeye, a provider of cloud-native
+application security
+and
+risk management
+solutions. GitLab stated that the acquisition would accelerate its
+Static Application Security Testing
+roadmap and enhance its
+software composition analysis
+and compliance capabilities.
+[
+69
+]
+[
+70
+]
+Controversy
+[
+edit
+]
+In December 2023, GitLab forced users in
+mainland China
+,
+Macau
+, and
+Hong Kong
+, to migrate to JiHu (gitlab.cn), the authorized Chinese entity which distributes and supports GitLab in the region, by February 2025, after which their accounts will be deleted. JiHu Information Technology was established by GitLab in 2021 to provide localized GitLab services tailored for the Chinese market, operating independently from GitLab.com.
+[
+71
+]
+In December 2024, JiHu faced severe internal and external criticism. A now-former JiHu GitLab DevOps architect publicly revealed an alleged "Endgame Plan" orchestrated by the company's CEO Liu Gang, which involved pressuring free GitLab CE users in China to become paying customers through potentially misleading legal tactics. Following these public accusations and a call for the CEO's removal, the architect was terminated and faced legal demands for retraction. He also made allegations regarding concealed American capital within JiHu GitLab, potentially posing national security risks due to the company's involvement with a Chinese aerospace entity.
+[
+72
+]
+See also
+[
+edit
+]
+Comparison of source-code-hosting facilities
+Codeberg
+Collaborative software
+Gitea
+Kubernetes
+– Open-source container software
+References
+[
+edit
+]
+↑
+"GitLab hauls in $268M Series E on 2.75B valuation"
+. September 17, 2019.
+↑
+"GitLab Names Bill Staples as New CEO"
+. Business Wire. December 5, 2024.
+↑
+"GitLab Appoints Jessica Ross As Chief Financial Officer"
+. GitLab Inc. December 2, 2025
+. Retrieved
+November 11,
+2026
+.
+↑
+"GitLab Appoints New Chief Product and Marketing Officer and Chief Information Officer"
+. Business Wire. September 2, 2025.
+1
+2
+3
+4
+5
+6
+"GitLab Inc. FY 2025 Annual Report (Form 10-K)"
+.
+U.S. Securities and Exchange Commission
+.
+U.S. Securities and Exchange Commission
+. March 21, 2025
+. Retrieved
+March 22,
+2025
+.
+↑
+"GitLab Reports Fourth Quarter and Full Year 2023 Financial Results"
+.
+ir.gitlab.com
+. March 15, 2023.
+Archived
+from the original on March 15, 2023
+. Retrieved
+March 15,
+2023
+.
+↑
+Sijbrandij, Sid (October 14, 2021).
+"GitLab goes public on Nasdaq a $10 billion IPO"
+.
+CNBC
+.
+Archived
+from the original on January 25, 2022
+. Retrieved
+November 10,
+2021
+.
+1
+2
+"GitLab goes public on Nasdaq a $10 billion IPO"
+.
+CNBC
+. October 14, 2021.
+Archived
+from the original on January 25, 2022
+. Retrieved
+November 10,
+2021
+.
+↑
+"Learn Git - GitLab"
+. Retrieved
+July 7,
+2024
+.
+↑
+"Control access and visibility - GitLab"
+. Retrieved
+July 7,
+2024
+.
+↑
+"Issues - GitLab"
+. Retrieved
+July 7,
+2024
+.
+↑
+"Tasks - GitLab"
+. Retrieved
+July 7,
+2024
+.
+↑
+"Wikis - GitLab"
+. Retrieved
+July 7,
+2024
+.
+↑
+"Snippets - GitLab"
+. Retrieved
+July 7,
+2024
+.
+↑
+Lee, Isabelle (October 14, 2021).
+"Coding platform GitLab leaps 23% in trading debut after pricing IPO at $77 a share"
+.
+Markets Insider
+.
+Archived
+from the original on June 8, 2023
+. Retrieved
+November 10,
+2021
+.
+↑
+"GitLab, founded by a Ukrainian citizen, raised $100 million. It became a unicorn valued at $ 1.1 billion"
+.
+AIN.UA
+. October 30, 2018.
+Archived
+from the original on June 28, 2021
+. Retrieved
+September 27,
+2019
+.
+↑
+"Dmytriy Zaporozhets, GitLab: "I believe that GitLab can be called a Ukrainian startup"
+"
+.
+AIN.UA
+. November 30, 2018.
+Archived
+from the original on February 21, 2022
+. Retrieved
+September 27,
+2019
+.
+↑
+Goled, Shraddha (September 22, 2021).
+"GitLab To Go Public: Tracing The Company's Highs & Lows"
+.
+Analytics India Magazine
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+"About GitLab"
+.
+about.gitlab.com
+. Retrieved
+May 5,
+2024
+.
+1
+2
+"GitLab now operating as US corporation"
+.
+GitLab
+. Retrieved
+July 4,
+2026
+.
+1
+2
+Albert-Deitch, Cameron (November 13, 2018).
+"How This Startup Made $10.5 Million in Revenue With Every Single Employee Working From Home"
+.
+Inc.com
+.
+Archived
+from the original on April 26, 2020
+. Retrieved
+April 10,
+2020
+.
+1
+2
+3
+Novet, Jordan (July 9, 2015).
+"Y Combinator-backed GitHub competitor GitLab raises $1.5M"
+.
+VentureBeat
+.
+Archived
+from the original on March 22, 2021
+. Retrieved
+July 12,
+2017
+.
+1
+2
+Novet, Jordan (July 18, 2020).
+"This Company Was Fully Remote with 1,300 Employees Long before Coronavirus — Here's How They Did It"
+.
+CNBC
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+Cameron Albert-Deitch (September 23, 2019).
+"This $2.75 Billion Company Employs Only Remote Workers. Here's How It Works"
+. Inc.
+Archived
+from the original on December 8, 2022
+. Retrieved
+December 9,
+2022
+.
+↑
+Liu, Jennifer (December 9, 2020).
+"How a Company with 1,300 Remote Workers in 65 countries Is Approaching Holiday Events"
+.
+CNBC
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+"GitLab.com Database Incident"
+.
+Archived
+from the original on March 22, 2021
+. Retrieved
+February 1,
+2017
+.
+↑
+"Gitlab Database Incident - Live Troubleshooting - YouTube"
+.
+YouTube
+.
+Archived
+from the original on March 22, 2021
+. Retrieved
+August 1,
+2018
+.
+↑
+Hughes, Matthew (February 1, 2017).
+"GitLab offline after catastrophic database error loses mountains of data"
+.
+The Next Web
+.
+Archived
+from the original on August 1, 2018
+. Retrieved
+August 1,
+2018
+.
+↑
+"GitLab gets a native integration with Google's Kubernetes Engine"
+.
+TechCrunch
+. April 5, 2018
+. Retrieved
+December 29,
+2019
+.
+↑
+"GNOME, Welcome to GitLab!"
+.
+GitLab
+.
+Archived
+from the original on June 6, 2018
+. Retrieved
+June 6,
+2018
+.
+↑
+"GNOME moves to Gitlab – GNOME"
+.
+Gnome.org
+. Archived from
+the original
+on December 23, 2020
+. Retrieved
+June 6,
+2018
+.
+↑
+"Why the KDE community is #movingtogitlab"
+.
+GitLab
+. Retrieved
+July 3,
+2026
+.
+↑
+"KDE migration to GitLab (#7) · Issues · GitLab.com / marketing / Developer Relations / DevRel Programs / Open Source Program / GitLab Open Source Partners / Community Support · GitLab"
+.
+GitLab
+. Retrieved
+July 3,
+2026
+.
+↑
+"KDE migration to GitLab (#24900) · Issues · GitLab.org / GitLab · GitLab"
+.
+GitLab
+. Retrieved
+July 3,
+2026
+.
+↑
+"Hey, data teams - We're working on a tool just for you"
+. August 1, 2018.
+Archived
+from the original on August 26, 2021
+. Retrieved
+August 25,
+2021
+.
+↑
+"Update on our planned move from Azure to Google Cloud Platform"
+.
+The Official Gitlab Blog
+. July 19, 2018.
+Archived
+from the original on November 11, 2018
+. Retrieved
+December 18,
+2018
+.
+↑
+"Framasoft Gitlab CE's repositories mirror"
+.
+apt.gitlab.mirror.Framasoft.org
+.
+Archived
+from the original on October 26, 2020
+. Retrieved
+December 4,
+2020
+.
+↑
+Miller, Ron (March 24, 2020).
+"GitLab offers key lessons in running an all-remote workforce in new e-book"
+.
+TechCrunch
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+Daso, Frederick (October 4, 2021).
+"Pareto Eliminates Mundane Tasks For Founders Building Their Startups"
+.
+Forbes
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+Tan, Aaron (April 15, 2020).
+"GitLab expands into Australia as DevOps tooling market heats up"
+.
+Computer Weekly
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+Akutsu, Yoshikazu (April 30, 2020).
+"GitLab launches in the Japanese market "DevOps life cycle is realized in a single unit"
+"
+.
+TechRepublic
+.
+Archived
+from the original on September 25, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+Levy, Ari (December 1, 2020).
+"GitLab is being valued at more than $6 billion in secondary share sale"
+.
+CNBC
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+"OMERS Participates in Secondary Shares Deal of GitLab"
+.
+SWFI
+.
+Archived
+from the original on January 19, 2021
+. Retrieved
+January 19,
+2021
+.
+↑
+"GitLab China established a joint venture company "Jihu"
+"
+.
+Finance Sina
+. March 19, 2021.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+"Meltano Spins out of GitLab, Raises $4.2M in Seed Funding Led by GV to Enhance Open Source Data Integration"
+.
+GitLab
+.
+Archived
+from the original on August 26, 2021
+. Retrieved
+August 25,
+2021
+.
+↑
+Sawers, Paul (August 2, 2021).
+"GitLab's open source Package Hunter detects malicious code in dependencies"
+.
+Venture Beat
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+Sharwood, Simon (August 4, 2022).
+"GitLab plans to delete dormant projects in free accounts"
+.
+The Register
+.
+Archived
+from the original on August 5, 2022
+. Retrieved
+August 5,
+2022
+.
+↑
+Sharwood, Simon (August 5, 2022).
+"GitLab U-turns on deleting dormant projects after backlash"
+.
+The Register
+.
+Archived
+from the original on August 8, 2022
+. Retrieved
+August 8,
+2022
+.
+↑
+@gitlab (August 4, 2022).
+"Gitlab's response regarding inactive repos"
+(
+Tweet
+)
+. Retrieved
+August 8,
+2022
+–
+via
+Twitter
+.
+↑
+"GitLab announces AI-DevSecOps platform GitLab 16"
+.
+techrepublic.com
+. May 26, 2023.
+Archived
+from the original on June 4, 2023
+. Retrieved
+June 9,
+2023
+.
+↑
+"Exclusive: Google-backed software developer GitLab explores sale, sources say"
+.
+Reuters
+. July 17, 2024
+. Retrieved
+July 17,
+2024
+.
+↑
+"GitLab Reports Fourth Quarter and Full Year Fiscal Year 2026 Financial Results; Board of Directors Authorizes $400 million for Share Repurchase Program"
+.
+ir.gitlab.com
+. Retrieved
+April 29,
+2026
+.
+↑
+"GitLab Raises $4M Series A Round From Khosla Ventures"
+.
+TechCrunch
+. September 17, 2015.
+Archived
+from the original on March 22, 2021
+. Retrieved
+December 17,
+2016
+.
+↑
+Miller, Ron (September 13, 2016).
+"GitLab secures $20 million Series B"
+.
+TechCrunch
+.
+Archived
+from the original on March 22, 2021
+. Retrieved
+November 3,
+2016
+.
+↑
+"GitLab raises $20M Series C round led by GV"
+.
+TechCrunch
+.
+Archived
+from the original on August 1, 2018
+. Retrieved
+August 1,
+2018
+.
+↑
+"Ukrainian startup GitLab raises $268 million at a valuation of $2.7 billion"
+.
+AIN.UA
+. September 18, 2019.
+Archived
+from the original on September 27, 2019
+. Retrieved
+September 27,
+2019
+.
+↑
+"GitLab raises $268 million at a $2.7 billion valuation"
+.
+VentureBeat
+. September 17, 2019.
+Archived
+from the original on September 27, 2019
+. Retrieved
+September 27,
+2019
+.
+↑
+Levy, Ari (September 17, 2021).
+"Microsoft GitHub rival GitLab files to go public after annualized revenue tops $200 million"
+.
+CNBC
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+1
+2
+Levy, Ari (October 14, 2021).
+"GitLab jumps 35% in its Nasdaq debut after code-sharing company priced IPO above expected range"
+.
+CNBC
+.
+Archived
+from the original on November 4, 2021.
+↑
+"A GitLab forge for all teachers and students in France?"
+.
+fosdem.org
+.
+Archived
+from the original on February 10, 2023
+. Retrieved
+February 10,
+2023
+.
+1
+2
+Degeler, Andrii (March 3, 2015).
+"Code Collaboration Platform GitLab Acquires Rival Gitorious"
+.
+The Next Web
+.
+Archived
+from the original on March 22, 2021
+. Retrieved
+August 1,
+2018
+.
+↑
+"GitLab acquires software chat startup Gitter, will open-source the code"
+.
+VentureBeat
+. March 15, 2017.
+Archived
+from the original on July 8, 2018
+. Retrieved
+August 1,
+2018
+.
+↑
+"Gitter is joining the GitLab team"
+.
+GitLab
+.
+Archived
+from the original on March 15, 2017
+. Retrieved
+March 15,
+2017
+.
+↑
+"GitLab acquires Gemnasium to strengthen its security services"
+.
+TechCrunch
+.
+Archived
+from the original on August 1, 2018
+. Retrieved
+August 1,
+2018
+.
+↑
+Condon, Stephanie.
+"GitLab makes CI/CD tools available for GitHub repositories"
+.
+ZDNet
+.
+Archived
+from the original on April 5, 2018
+. Retrieved
+August 1,
+2018
+.
+↑
+Taft, Darryl (June 12, 2021).
+"GitLab makes two acquisitions to shift fuzz testing left"
+.
+TechTarget
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+Lardinois, Frederic (June 2, 2021).
+"GitLab acquires UnReview as it looks to bring more ML tools to its platform"
+.
+TechCrunch
+.
+Archived
+from the original on November 10, 2021
+. Retrieved
+November 10,
+2021
+.
+↑
+"GitLab will create the first integrated observability solution within a DevOps Platform"
+.
+GitLab Investor Relations
+. December 14, 2021.
+Archived
+from the original on December 17, 2021
+. Retrieved
+December 17,
+2021
+.
+↑
+GitLab, David DeSanto, Chief Product Officer; Oxeye, Dean Agron, co-founder and CEO (March 20, 2024).
+"Oxeye joins GitLab to advance application security capabilities"
+.
+GitLab
+. Retrieved
+July 29,
+2026
+.
+{{
+cite web
+}}
+:  CS1 maint: multiple names: authors list (
+link
+)
+↑
+"GitLab Acquires Oxeye to Advance Application Security & Governance Capabilities"
+.
+GitLab
+. Retrieved
+July 29,
+2026
+.
+↑
+"GitLab不再为中国区用户提供GitLab.com账号服务 旧账户将被删除 - 最新消息"
+(in Chinese (China)). cnBeta
+. Retrieved
+April 13,
+2025
+.
+↑
+号召全体员工“一起开除老板”，极狐 GitLab 架构师怒斥高层“恐吓免费版用户”，前员工揭 CEO“不懂开源”-36氪
+[
+"Let's All Fire the Boss": JiHu GitLab Architect Lambastes Executives for "Threatening Free Users," Ex-Employee Exposes CEO's "Lack of Open Source Understanding" - 36Kr
+]
+.
+36kr.com
+. April 14, 2025
+. Retrieved
+April 13,
+2025
+.
+External links
+[
+edit
+]
+Wikimedia Commons has media related to
+GitLab
+.
+Official website
+Business data for GitLab Inc.:
+Google
+SEC filings
+Yahoo!
+v
+t
+e
+Bug tracking systems
+Years indicate the date of first stable release.
+Client-server
+Free software
+GNATS
+(
+1992
+)
+Debbugs
+(
+1994
+/
+1999
+)
+Bugzilla
+(
+1998
+)
+Request Tracker
+(
+1999
+)
+MantisBT
+(
+2000
+)
+Roundup
+(
+2001
+)
+Trac
+(
+2004
+)
+Redmine
+(
+2006
+)
+Apache Allura
+(
+2009
+)
+Maniphest
+(
+2010
+)
+Tuleap
+(
+2011
+)
+GitLab
+(
+2011
+)
+Apache Bloodhound
+(
+2012
+)
+discontinued
+Gitea
+(
+2016
+)
+Forgejo
+(
+2022
+)
+Proprietary
+Helix ALM
+(formerly TestTrack) (
+1998
+)
+Axosoft
+(
+2002
+)
+Jira
+(
+2002
+)
+Azure DevOps Server
+(
+2005
+)
+YouTrack
+(
+2009
+)
+Distributed
+Free software
+Fossil
+(
+2006
+)
+Proprietary
+Azure DevOps Server
+(
+2013
+)
+SaaS
+-only
+SourceForge
+(
+1999
+)
+GNU Savannah
+(
+2000
+)
+OSDN
+(
+2002
+)
+discontinued
+Launchpad
+(
+2004
+)
+Assembla
+(
+2005
+)
+CodePlex
+(
+2006
+)
+discontinued
+GitHub
+(
+2008
+)
+Bitbucket
+(
+2008
+)
+YouTrack
+(
+2011
+)
+Azure DevOps Services
+(
+2012
+)
+GitLab
+(
+2014
+)
+Codeberg
+(
+2019
+)
+Gitea
+(
+2022
+)
+Category
+Comparison
+Retrieved from "
+https://en.wikipedia.org/w/index.php?title=GitLab_Inc.&oldid=1389673255
+"
+Categories
+:
+2021 initial public offerings
+500 Startups companies
+Companies listed on the Nasdaq
+Free software companies
+Git (software)
+Open-source software hosting facilities
+Project hosting websites
+Remote companies
+Technology companies of the Netherlands
+Version control
+Y Combinator companies
+Hidden categories:
+Articles with short description
+Short description is different from Wikidata
+Use American English from June 2025
+All Wikipedia articles written in American English
+Use mdy dates from June 2025
+Pages with non-numeric formatnum arguments
+Articles needing cleanup from December 2021
+All pages needing cleanup
+Wikipedia list cleanup from December 2021
+CS1 maint: multiple names: authors list
+CS1 Chinese (China)-language sources (zh-cn)
+CS1 uses Chinese-language script (zh)
+Commons category link is locally defined
+This page was last edited on 5 December 2026, at 01:15
+(UTC)
+.
+Page was rendered with
+Parsoid
+.
+Text is available under the
+Creative Commons Attribution-ShareAlike 4.0 License
+;
+additional terms may apply. By using this site, you agree to the
+Terms of Use
+and
+Privacy Policy
+. Wikipedia® is a registered trademark of the
+Wikimedia Foundation, Inc.
+, a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+GitLab Inc.
+1 language
+Add topic
+
+--- EXTRACTED SOCIAL/PROFILE LINKS ---
+"Gitlab Database Incident - Live Troubleshooting - YouTube" -> https://www.youtube.com/playlist?list=PLLhSMqmFa5p_QwTyFWnYNDK8LWfvcdoxa
+"Gitlab's response regarding inactive repos" -> https://twitter.com/gitlab/status/1555325376687226883
+Archived -> https://web.archive.org/web/20210322043256/https://www.youtube.com/playlist?list=PLLhSMqmFa5p_QwTyFWnYNDK8LWfvcdoxa

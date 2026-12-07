@@ -1,0 +1,530 @@
+{
+  "metadata": {
+    "company_slug": "gitlab",
+    "last_scraped_utc": "2026-12-07T16:24:10Z",
+    "sources_scraped": [
+      "https://about.gitlab.com/company/",
+      "https://about.gitlab.com/company/team/e-group/",
+      "https://about.gitlab.com/company/visiting/",
+      "https://about.gitlab.com/platform/",
+      "https://en.wikipedia.org/wiki/GitLab_Inc.",
+      "https://www.sec.gov/Archives/edgar/data/1653482/000162828024012963/gitlab-20240131xexx211fy24.htm"
+    ],
+    "spot_check_warnings": []
+  },
+  "company_overview": {
+    "company_name": "GitLab Inc.",
+    "ticker_symbol": "GTLB",
+    "founded_year": 2011,
+    "incorporated_year": 2014,
+    "founders": [
+      "Dmytro Zaporozhets",
+      "Sytse Sijbrandij"
+    ],
+    "headquarters": "San Francisco, CA, United States",
+    "operating_model": "All-remote",
+    "employee_count_estimate": 2375,
+    "industry": "Software",
+    "business_domains": [
+      "DevOps",
+      "DevSecOps",
+      "Source Code Management",
+      "CI/CD",
+      "Agentic AI",
+      "Application Security"
+    ],
+    "website": "https://about.gitlab.com/company/",
+    "social_links": {
+      "linkedin": "https://www.linkedin.com/company/gitlab-com",
+      "github": null,
+      "x_twitter": "https://twitter.com/gitlab",
+      "youtube": "https://www.youtube.com/channel/UCnMGQ8QHMAnVIsI3xJrihhg"
+    },
+    "ai_executive_summary": "GitLab Inc. operates and develops an intelligent orchestration platform and open-core DevOps software package used by millions to develop, secure, and operate software. Operating as a major all-remote company, it provides comprehensive DevSecOps and agentic AI tools across a unified control plane.",
+    "missing_fields_flagged": [
+      "github"
+    ]
+  },
+  "people_and_leadership": [
+    {
+      "id": "exec-001",
+      "name": "Bill Staples",
+      "role_designation": "Chief Executive Officer",
+      "category": "C-Suite",
+      "department": "Executive Management",
+      "in_seat_since": null,
+      "bio_summary": "Bill Staples serves as the Chief Executive Officer of GitLab Inc., guiding the company's executive leadership and overall strategic vision.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-002",
+      "name": "Jessica Ross",
+      "role_designation": "Chief Financial Officer",
+      "category": "C-Suite",
+      "department": "Finance",
+      "in_seat_since": null,
+      "bio_summary": "Jessica Ross acts as the Chief Financial Officer, overseeing the financial operations and fiscal strategies of the company.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-003",
+      "name": "Ian Steward",
+      "role_designation": "Chief Revenue Officer",
+      "category": "C-Suite",
+      "department": "Revenue",
+      "in_seat_since": null,
+      "bio_summary": "Ian Steward is the Chief Revenue Officer responsible for driving global sales growth and revenue expansion across markets.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-004",
+      "name": "Thomas Lloyd",
+      "role_designation": "Chief Business and Legal Officer",
+      "category": "C-Suite",
+      "department": "Legal and Business",
+      "in_seat_since": null,
+      "bio_summary": "Thomas Lloyd leads corporate business strategies and legal affairs as the Chief Business and Legal Officer.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-005",
+      "name": "Manav Khurana",
+      "role_designation": "Chief Product and Marketing Officer",
+      "category": "C-Suite",
+      "department": "Product and Marketing",
+      "in_seat_since": null,
+      "bio_summary": "Manav Khurana manages product development and marketing operations as the Chief Product and Marketing Officer.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-006",
+      "name": "Siva Padisetty",
+      "role_designation": "Chief Technology Officer",
+      "category": "C-Suite",
+      "department": "Technology",
+      "in_seat_since": null,
+      "bio_summary": "Siva Padisetty serves as the Chief Technology Officer, overseeing technical execution and engineering strategies.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-007",
+      "name": "Manu Narayan",
+      "role_designation": "Chief Information Officer",
+      "category": "C-Suite",
+      "department": "Information Technology",
+      "in_seat_since": null,
+      "bio_summary": "Manu Narayan holds the position of Chief Information Officer, managing the company's internal IT infrastructure and architecture.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-008",
+      "name": "Chaim Mazal",
+      "role_designation": "Chief Information Security Officer",
+      "category": "C-Suite",
+      "department": "Security",
+      "in_seat_since": null,
+      "bio_summary": "Chaim Mazal is the Chief Information Security Officer responsible for enterprise security and data protection guardrails.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-009",
+      "name": "Rob Allen",
+      "role_designation": "Chief People Officer",
+      "category": "C-Suite",
+      "department": "Human Resources",
+      "in_seat_since": null,
+      "bio_summary": "Rob Allen serves as the Chief People Officer, directing human resources, people operations, and all-remote workplace culture.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-010",
+      "name": "Sherrod Patching",
+      "role_designation": "Chief Customer Officer",
+      "category": "C-Suite",
+      "department": "Customer Success",
+      "in_seat_since": null,
+      "bio_summary": "Sherrod Patching is the Chief Customer Officer managing global customer success, engagement, and support relations.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://about.gitlab.com/company/team/e-group/"
+    },
+    {
+      "id": "exec-011",
+      "name": "Sytse \"Sid\" Sijbrandij",
+      "role_designation": "Chairman",
+      "category": "Board of Directors",
+      "department": "Board",
+      "in_seat_since": null,
+      "bio_summary": "Sytse Sijbrandij is a co-founder of GitLab and serves as the Chairman of the Board of Directors.",
+      "profile_url": null,
+      "linkedin_url": null,
+      "source_url": "https://en.wikipedia.org/wiki/GitLab_Inc."
+    }
+  ],
+  "network_and_presence": {
+    "locations": [
+      {
+        "entity_name": "GitLab Inc",
+        "city": "San Francisco",
+        "country": "United States",
+        "region": "North America",
+        "type": "Mailing Address"
+      },
+      {
+        "entity_name": "GitLab Federal, LLC",
+        "city": "Tysons",
+        "country": "United States",
+        "region": "North America",
+        "type": "Mailing Address"
+      },
+      {
+        "entity_name": "GitLab BV / GitLab IT BV",
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "region": "EMEA",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab UK Ltd",
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "EMEA",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab France SAS",
+        "city": "Paris",
+        "country": "France",
+        "region": "EMEA",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab GmbH",
+        "city": "München",
+        "country": "Germany",
+        "region": "EMEA",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab PTY Ltd",
+        "city": "North Sydney",
+        "country": "Australia",
+        "region": "APAC",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab Canada Corp.",
+        "city": "Vancouver",
+        "country": "Canada",
+        "region": "North America",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab GK",
+        "city": "Tokyo",
+        "country": "Japan",
+        "region": "APAC",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab Korea Limited",
+        "city": "Seoul",
+        "country": "South Korea",
+        "region": "APAC",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab Singapore Holding PTE. LTD.",
+        "city": "Singapore",
+        "country": "Singapore",
+        "region": "APAC",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab Singapore PTE LTD.",
+        "city": "Singapore",
+        "country": "Singapore",
+        "region": "APAC",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab Ireland Limited",
+        "city": "Dublin",
+        "country": "Ireland",
+        "region": "EMEA",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab Iberia SL",
+        "city": "Madrid",
+        "country": "Spain",
+        "region": "EMEA",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab Israel Ltd",
+        "city": "Tel Aviv",
+        "country": "Israel",
+        "region": "EMEA",
+        "type": "Office"
+      },
+      {
+        "entity_name": "GitLab India Private Ltd",
+        "city": "Mumbai",
+        "country": "India",
+        "region": "APAC",
+        "type": "Office"
+      }
+    ],
+    "products_and_services": [
+      {
+        "name": "GitLab Duo Agent Platform",
+        "category": "Agentic AI",
+        "deployment_models": [
+          "Multi-tenant SaaS",
+          "Self-Managed",
+          "Single-tenant SaaS"
+        ],
+        "description": "Orchestrates AI agents across the software development lifecycle to automate workflows and tasks."
+      },
+      {
+        "name": "CI/CD",
+        "category": "Continuous Integration & Delivery",
+        "deployment_models": [
+          "Multi-tenant SaaS",
+          "Self-Managed"
+        ],
+        "description": "Built-in continuous integration and delivery pipelines for automated testing, building, and deployments."
+      },
+      {
+        "name": "Source Code Management",
+        "category": "Version Control",
+        "deployment_models": [
+          "Multi-tenant SaaS",
+          "Self-Managed"
+        ],
+        "description": "Distributed version control repositories and code review workflows based on Git."
+      },
+      {
+        "name": "Application Security Testing",
+        "category": "Security & Governance",
+        "deployment_models": [
+          "Multi-tenant SaaS",
+          "Self-Managed"
+        ],
+        "description": "Static and dynamic application security testing, vulnerability scanning, and compliance management."
+      },
+      {
+        "name": "Orbit Context Graph",
+        "category": "Visibility & Measurement",
+        "deployment_models": [
+          "Multi-tenant SaaS",
+          "Self-Managed"
+        ],
+        "description": "Drives data-driven insights, analytics, and lifecycle context across the software delivery process."
+      }
+    ],
+    "subsidiaries": [
+      {
+        "name": "GitLab Federal, LLC",
+        "jurisdiction": "United States",
+        "region": "North America"
+      },
+      {
+        "name": "GitLab GK",
+        "jurisdiction": "Japan",
+        "region": "APAC"
+      },
+      {
+        "name": "GitLab Korea Limited",
+        "jurisdiction": "South Korea",
+        "region": "APAC"
+      },
+      {
+        "name": "GitLab B.V.",
+        "jurisdiction": "Netherlands",
+        "region": "EMEA"
+      },
+      {
+        "name": "GitLab IT B.V.",
+        "jurisdiction": "Netherlands",
+        "region": "EMEA"
+      },
+      {
+        "name": "GitLab UK Limited",
+        "jurisdiction": "United Kingdom",
+        "region": "EMEA"
+      },
+      {
+        "name": "GitLab GmbH",
+        "jurisdiction": "Germany",
+        "region": "EMEA"
+      },
+      {
+        "name": "GITLAB PTY LTD",
+        "jurisdiction": "Australia",
+        "region": "APAC"
+      },
+      {
+        "name": "GITLAB CANADA CORP.",
+        "jurisdiction": "Canada",
+        "region": "North America"
+      },
+      {
+        "name": "GitLab France",
+        "jurisdiction": "France",
+        "region": "EMEA"
+      },
+      {
+        "name": "GITLAB IRELAND LIMITED",
+        "jurisdiction": "Ireland",
+        "region": "EMEA"
+      },
+      {
+        "name": "GitLab Services Inc.",
+        "jurisdiction": "United States",
+        "region": "North America"
+      },
+      {
+        "name": "GITLAB SINGAPORE HOLDING PTE. LTD.",
+        "jurisdiction": "Singapore",
+        "region": "APAC"
+      },
+      {
+        "name": "GITLAB SINGAPORE PTE. LTD.",
+        "jurisdiction": "Singapore",
+        "region": "APAC"
+      },
+      {
+        "name": "GitLab Information Technology (Hubei) Co., Ltd.",
+        "jurisdiction": "China",
+        "region": "APAC"
+      },
+      {
+        "name": "JiHu Innovation (Beijing) Information Technology Co., Ltd",
+        "jurisdiction": "China",
+        "region": "APAC"
+      },
+      {
+        "name": "JiHu GitLab Technology Limited",
+        "jurisdiction": "Hong Kong",
+        "region": "APAC"
+      },
+      {
+        "name": "JiHu Information Technology (Chongqing) Co., Ltd",
+        "jurisdiction": "China",
+        "region": "APAC"
+      },
+      {
+        "name": "GitLab Iberia, S.L.",
+        "jurisdiction": "Spain",
+        "region": "EMEA"
+      },
+      {
+        "name": "GitLab India Private Limited",
+        "jurisdiction": "India",
+        "region": "APAC"
+      }
+    ],
+    "investors_and_acquisitions": [
+      {
+        "name": "Y Combinator",
+        "relationship_type": "Seed Accelerator",
+        "domain": "Startup Accelerator"
+      },
+      {
+        "name": "Khosla Ventures",
+        "relationship_type": "Series A Investor",
+        "domain": "Venture Capital"
+      },
+      {
+        "name": "August Capital",
+        "relationship_type": "Series B Investor",
+        "domain": "Venture Capital"
+      },
+      {
+        "name": "GV",
+        "relationship_type": "Series C Investor",
+        "domain": "Venture Capital"
+      },
+      {
+        "name": "ICONIQ Capital",
+        "relationship_type": "Series D & E Investor",
+        "domain": "Venture Capital"
+      },
+      {
+        "name": "Goldman Sachs",
+        "relationship_type": "Series E Investor",
+        "domain": "Investment Banking"
+      },
+      {
+        "name": "Gitorious",
+        "relationship_type": "Acquisition",
+        "domain": "Git Hosting Service"
+      },
+      {
+        "name": "Gitter",
+        "relationship_type": "Acquisition",
+        "domain": "Software Chat Startup"
+      },
+      {
+        "name": "Gemnasium",
+        "relationship_type": "Acquisition",
+        "domain": "Vulnerability Scanning"
+      },
+      {
+        "name": "Peach Tech",
+        "relationship_type": "Acquisition",
+        "domain": "Security Software & Fuzz Testing"
+      },
+      {
+        "name": "Fuzzit",
+        "relationship_type": "Acquisition",
+        "domain": "Fuzz Security Testing"
+      },
+      {
+        "name": "UnReview",
+        "relationship_type": "Acquisition",
+        "domain": "Code Review Automation"
+      },
+      {
+        "name": "Opstrace, Inc.",
+        "relationship_type": "Acquisition",
+        "domain": "Software Monitoring & Observability"
+      },
+      {
+        "name": "Oxeye",
+        "relationship_type": "Acquisition",
+        "domain": "Cloud-Native Application Security"
+      }
+    ],
+    "partners": [
+      {
+        "name": "Google Cloud Platform",
+        "partner_type": "Cloud Provider and Integration Partner"
+      },
+      {
+        "name": "AWS",
+        "partner_type": "Cloud Provider Partner"
+      }
+    ]
+  }
+}

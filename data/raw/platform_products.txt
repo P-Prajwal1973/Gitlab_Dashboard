@@ -1,0 +1,434 @@
+SOURCE_URL: https://about.gitlab.com/platform/
+
+--- VISIBLE TEXT ---
+GitLab Platform - Speed with control
+Close
+To search repositories and projects, login to
+gitlab.com
+.
+Suggestions
+GitLab Duo Agent Platform
+Code Suggestions (AI)
+CI/CD
+GitLab on AWS
+GitLab on Google Cloud
+Why GitLab?
+Platform
+DevOps
+CI/CD
+Source Code Management
+Agile Delivery
+Artifact Management
+Security & Governance
+Application Security Testing
+Governance & Compliance
+Secrets Management
+Supply Chain Security
+Agentic AI & Context
+Duo Agent Platform
+Orbit Context Graph
+Visibility & Measurement
+Explore the Platform
+GitLab Orbit is generally available
+Higher agent accuracy, lower token cost
+Read the announcement
+Solutions
+Outcomes
+DevOps Modernization
+Security Modernization
+AI Modernization
+By size
+Enterprise
+Small Business
+Startups
+Industries
+Financial Services
+Public Sector
+Telecommunications
+Automotive
+Education
+Aerospace
+View all Solutions
+GitLab Security Standard
+Learn how to harden your software factory and let AI agents earn autonomy, without trading away security.
+Explore the standard
+Pricing
+Resources
+Discover
+Docs
+University
+Demo Series
+Demo Hub
+Services
+Well Architected
+Connect
+Blog
+Community
+Customers
+Partners
+Events
+View all resources
+Whatâs new in GitLab
+Stay updated with our latest features and improvements.
+Read the latest
+Company
+About
+Jobs
+Press
+Handbook
+Leadership
+Investor relations
+Trust Center
+AI Transparency Center
+Newsletter
+Contact us
+Talk to sales
+Support portal
+Customer portal
+Request a demo
+Get free trial
+Sign in
+English
+Deutsch
+EspaÃ±ol
+FranÃ§ais
+Italiano
+æ¥æ¬èª
+PortuguÃªs
+Get free trial
+GitLab Orbit is generally available. Increase agent accuracy and lower token cost
+Read the announcement
+Platform
+One control plane
+for teams and agents
+Plan, build, secure, and orchestrate on one platform you can trust.
+Get free trial
+View pricing
+Key Platform Capabilities
+Show all
+DevOps
+Unify SDLC stages as a single shared source of truth.
+Planning
+Agile planning framework
+Epics, issues, and tasks
+Service desk
+Source Code Management
+Code repositories
+Code merge requests
+Code review
+Continuous Integration
+Built-in CI/CD
+Code testing
+CI/CD catalog
+Artifact Registry
+Package registry
+Container registry
+Virtual registry
+Continuous Delivery
+Environment management
+Release management
+Feature flags
+Replacement for separate DevOps tools, such as JIRA, GitHub, Jenkins, JFrog, and Harness.
+Security & Governance
+Build policy-enforced application security into your SDLC.
+Application Security
+Static App Security Testing (SAST)
+Dynamic App Security Testing (DAST)
+API security
+Software Composition Analysis
+Container scanning
+Dependency scanning
+Continuous vulnerability scanning
+Vulnerability Management
+Vulnerability report
+Risk assessment data
+False positive detection
+Policy Enforcement
+Merge request approvals
+Pipeline execution policies
+Vulnerability management policies
+Compliance Management
+Software Bill of Materials
+Frameworks
+Audit events
+Replacement for separate security and compliance tools, such as Snyk and Veracode.
+Agentic AI
+Move from AI coding for developers to agents for teams across the SDLC.
+Agents for workflow automation
+Flows for multi-stage tasks
+Agentic chat
+MCP client & server
+Custom agents
+Custom flows
+Code and test generation
+Model selection
+External agents
+AI Catalog for agents and flows
+Explain, fix, and refactor code
+Custom rules
+Replacement for separate automation tools and AI coding assistants for SDLC.
+Unified Context
+Drive data-driven insights and actions across the SDLC.
+GitLab Orbit Context Graph
+DevOps reports
+Value stream analytics
+Issue analytics
+CI/CD analytics
+DORA metrics
+Product analytics
+Merge request analytics
+Security dashboard
+AI and SDLC Trends
+Contributor analytics
+Code review analytics
+Compliance dashboard
+Replacement for separate data and analytics tools for SDLC.
+Flexible Deployment
+Architected within organizational guardrails.
+GitLab.com (Multi-tenant SaaS)
+GitLab Self-Managed
+GitLab Flex
+Compute minutes per month
+Backup and restore
+GitLab Dedicated (Single-tenant SaaS)
+Cloud-agnostic deployment
+Storage units per month
+Disaster recovery
+GitLab Dedicated for Government
+Air-gapped deployment
+Runners to execute CI/CD jobs
+Globally distributed cloning
+GitLab-managed models
+Self-hosted models
+Replacement for tools with limited, such as cloud-only, deployment options.
+GitLab Flex
+Consume with GitLab Flex
+Make one annual commitment, and steer your spend across seat-based licenses and usage-based credits without re-procurement.
+Learn more about GitLab Flex
+Agents in the loop.
+You above it.
+Specialized agents and flows across planning, coding, security, and delivery, with policy and audit on every action.
+GitLab Duo Agent Platform
+Specialized agents
+Assistants that clear toil across the software development lifecycle.
+Agentic workflows
+Combine multiple agents into automated sequences.
+Enterprise governance
+Policy, visibility, and deployment choice built in.
+Extensibility
+Connect your tools, systems, and models.
+Run it your way
+GitLab adapts to your enterprise guardrails for security, compliance, and deployment.
+Migrate today
+Talk to sales
+Self-managed
+Deploy your own instance anywhere with user-controlled upgrades
+GitLab.com
+Multi-tenant SaaS with the lowest cost of infrastructure operations
+GitLab Dedicated
+Single-tenant SaaS managed by GitLab in your preferred cloud region, with private networking
+GitLab Dedicated for Government
+FedRAMP Moderate authorized single-tenant SaaS on AWS GovCloud
+What's new
+See what we just shipped
+Explore the latest features, improvements, and capabilities added to GitLab. New capabilities are added monthly.
+View recent updates
+Slide 1 of 6
+The faster deployment capabilities GitLab enables directly contribute to our business growth. Communications service providers choose us because we can deliver innovation at the speed their markets demand.
+50%
+faster deployments
+10x
+increase in testing scenarios
+Daniel Costa Soares
+Head of Software Automation and Support
+, Ericsson OSS/BSS
+Read the case study
+50%
+faster deployments
+10x
+increase in testing scenarios
+We built our primary digital platform â the interface for millions of our customers â from the ground up with GitLab. This software is critical to our success, so GitLab is, too.
+Up to 20%
+infrastructure cost savings
+80%
+less time spent on pipeline maintenance
+Lukas Pradel
+Software Engineer
+, Deutsche Bahn
+Read the case study
+Up to 20%
+infrastructure cost savings
+80%
+less time spent on pipeline maintenance
+We built a spacecraft from scratch in five years. If we hadnât adopted GitLab, we could not have done that. The lander would not have flown â not in the timeframe we were working on and with the number of people we had on the team.
+10x
+increase in release cadence
+99%
+reduction in downtime
+James Blakeslee
+Software Lead
+, Intuitive Machines
+Read the case study
+10x
+increase in release cadence
+99%
+reduction in downtime
+Our insurance company customers need to respond to disaster victims as fast as possible. With our GEO platform, which we built with GitLab, they have the data they need to help people in days, instead of months or even years.
+25%
+increase in MR speed
+40%
+decrease in deployment time
+Andre Nita
+Chief Technology Officer
+, McKenzie Intelligence Services
+Read the case study
+25%
+increase in MR speed
+40%
+decrease in deployment time
+We turned to GitLab to allow us to rethink, and disrupt, the way we develop and build software swiftly, without compromising security. Itâs how we enable our agile software development business.
+90%
+savings in labor/admin
+13x
+faster security scanning
+Glenn Kurowski
+Senior Vice President and CTO
+, CACI
+Read the case study
+90%
+savings in labor/admin
+13x
+faster security scanning
+Dealing with our sprawling toolchain was a real nightmare for our developers. Consolidating on GitLab allowed us to give our software development team a better experience, and they are a lot happier now.
+>98%
+decrease in build queue time
+17%
+boost in developer happiness scores
+Nadav Robas
+DevOps & DevSecOps Manager
+, Agoda
+Read the case study
+>98%
+decrease in build queue time
+17%
+boost in developer happiness scores
+Extend GitLab with your existing tools
+GitLab integrates with leading Independent Software Vendors (ISVs) and cloud platforms to build a DevSecOps stack that fits your requirements. Connect the tools your teams already use while maintaining the modularity and extensibility your enterprise needs.
+Explore all integrations
+Are you just managing tools or shipping innovation?
+We've created a maturity framework based on our experience working with industry-leading customers. It offers prescriptive guidance on how to rapidly progress through three maturity stages.
+Get your DevOps maturity score
+Quiz takes 5 minutes or less
+Start building faster today
+Own what's next
+Get your free trial
+Contact sales
+Frequently asked questions
+Show all
+What is GitLab?
+GitLab is the intelligent orchestration platform for DevSecOps. It enables speed with control for agentic software engineering. Software teams and their agents plan, build, secure, and ship on one control plane: unified context, orchestration, security and governance, and execution on GitLab Core, inside your security boundary and under your rules.
+What capabilities does GitLab include?
+GitLab runs four peer pillars on one foundation. Execution and Workflows covers planning, source code management, CI/CD pipelines, registry, and delivery. Security and Governance covers application security, software composition analysis, compliance management, and agent governance. Context and Data covers analytics, value stream visibility, and lifecycle context including Context Graph. Agentic Orchestration covers GitLab Duo Agent Platform: agents, agentic workflows, model choice, and extensibility. Deployment and AI inference options let you choose where GitLab runs and which models power agents.
+What deployment options does GitLab offer?
+GitLab adapts to your enterprise guardrails for security, compliance, and deployment. GitLab.com is multi-tenant SaaS with fast setup. Self-Managed runs in your environment on any cloud or on premises, including air-gapped patterns.
+Learn about GitLab Community Edition (CE)
+. GitLab Dedicated and GitLab Dedicated for Government provide single-tenant SaaS with data residency and isolation controls. Across deployments you can use GitLab-managed models or self-hosted models, and reshape seats and agent usage with GitLab Flex.
+How does GitLab integrate with existing tools?
+Agentic coding tools, scanners, and business systems can plug into GitLab while GitLab stays the governed control plane. Use APIs, webhooks, integrations, and Model Context Protocol (MCP) so agents and tools share context under your policies. Connect planning, security, observability, and cloud systems, plus agentic coding tools such as Claude Code, Codex, and Cursor. Keep tools your teams trust, or consolidate onto native GitLab capabilities over time, without giving up one policy plane and one source of truth.
+What is GitLab Duo Agent Platform?
+GitLab Duo Agent Platform
+is how GitLab orchestrates agents across the software development lifecycle (SDLC). Foundational, custom, and external agents run flows for planning, coding, review, security, and CI/CD while humans stay above the loop with policy, identity, and audit. It turns coding speed into governed delivery across many developers, projects, and releases.
+What is intelligent orchestration?
+Intelligent orchestration means your teams set intent and guardrails while agents execute within them. Agents pick up work, pass context across stages, and produce outcomes your policies can verify. Humans and agents share one data model and one audit trail, so handoffs shrink and you get speed with control, not speed with chaos.
+How does GitLab help teams maintain velocity with AI?
+AI coding tools make individuals faster, but fragmented software development lifecycle (SDLC) tools leave review, security, and release behind. That is the path to speed with chaos. GitLab closes the AI Accountability Gap with lifecycle context agents can trust, policy-as-code at agent velocity, and full auditability of what agents change. Teams keep preferred coding clients while GitLab certifies work from plan to production.
+How is GitLab different from other DevOps tools?
+Coding tools keep one developer in flow. GitLab is the agentic infrastructure where many teams, projects, and releases stay connected so coding speed becomes delivery speed. You get unified context (not RAG over disconnected tools), workflows and flows under your rules, and guardrails that scale with agent output. Cloud and model choice stay with you. Point-tool collections cannot match one data model, one security boundary, and one control plane.
+Who should use GitLab?
+GitLab serves technology leaders and platform owners responsible for modernizing their software delivery lifecycle. This includes CIOs, CTOs, and DevOps leaders who need to create unified experiences for engineering, design, and product teams. GitLab supports everyone involved in software delivery: developers, business analysts, product owners, testers, solution architects, security teams, and operations teams working together across the complete software lifecycle.
+How do I measure the business value of GitLab?
+Measure value on delivery, risk, and modernization outcomes from one data plane. Use DORA metrics, value stream analytics, security and compliance dashboards, and AI and SDLC trends to see velocity, quality, and posture across teams. A
+Forrester Consulting Total Economic Impactâ¢ study of GitLab Duo Agent Platform
+found 400% ROI and $7.5M net present value over three years, with payback in under six months. Modernization assessments and customer results show what consolidation and governed agentic delivery can unlock, so decisions rest on shared lifecycle data instead of tool-by-tool snapshots.
+Â®
+Footer links
+Pricing
+View plans
+Why Premium?
+Why Ultimate?
+Contact Us
+Contact sales
+Support portal
+Customer portal
+Status
+Terms of use
+Privacy statement
+Platform
+Explore the platform
+Duo Agent Platform
+CI/CD
+Orbit Context Graph
+Secrets Management
+Why GitLab
+Topics
+CI/CD
+GitOps
+DevOps
+Version Control
+DevSecOps
+Cloud Native
+AI for Coding
+Agentic AI
+Solutions
+DevOps modernization
+Security modernization
+AI modernization
+Financial services
+Public sector
+Telecommunications
+Automotive
+Education
+Aerospace
+Enterprise
+Small business
+Startups
+GitOps
+Software composition analysis
+Value stream management
+All solutions
+Resources
+Install
+Quick start guides
+Docs
+University
+Demo Series
+Demo Hub
+Services
+Blog
+Community
+Customers
+Partners
+Events
+Newsletter
+What's new
+All resources
+Company
+About
+Jobs
+Press
+Handbook
+Leadership
+Investor relations
+Trust Center
+AI Transparency Center
+Sustainability
+Diversity, inclusion and belonging (DIB)
+Modern Slavery Transparency Statement
+Git is a trademark of Software Freedom Conservancy and our use of 'GitLab' is under license
+Â© 2026 GitLab Inc.
+
+--- EXTRACTED SOCIAL/PROFILE LINKS ---
+ -> https://twitter.com/gitlab
+ -> https://www.linkedin.com/company/gitlab-com
+ -> https://www.youtube.com/channel/UCnMGQ8QHMAnVIsI3xJrihhg
+Leadership -> /company/team/e-group/

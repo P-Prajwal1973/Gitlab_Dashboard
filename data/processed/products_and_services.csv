@@ -1,0 +1,6 @@
+name,category,deployment_models,description
+GitLab Duo Agent Platform,Agentic AI,"['Multi-tenant SaaS', 'Self-Managed', 'Single-tenant SaaS']",Orchestrates AI agents across the software development lifecycle to automate workflows and tasks.
+CI/CD,Continuous Integration & Delivery,"['Multi-tenant SaaS', 'Self-Managed']","Built-in continuous integration and delivery pipelines for automated testing, building, and deployments."
+Source Code Management,Version Control,"['Multi-tenant SaaS', 'Self-Managed']",Distributed version control repositories and code review workflows based on Git.
+Application Security Testing,Security & Governance,"['Multi-tenant SaaS', 'Self-Managed']","Static and dynamic application security testing, vulnerability scanning, and compliance management."
+Orbit Context Graph,Visibility & Measurement,"['Multi-tenant SaaS', 'Self-Managed']","Drives data-driven insights, analytics, and lifecycle context across the software delivery process."
